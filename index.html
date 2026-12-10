@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나트랑 가족여행 일정</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6F7;--card:#FFFFFF;--ink:#12262B;--muted:#5B6F75;--line:#D9E2E5;--sea:#0B6E7F;--sea-soft:#DDF0F3;
+--move:#2F5D9E;--move-bg:#E3ECF8;--eat:#8A5A00;--eat-bg:#FBEFD5;--rest:#2E6B3F;--rest-bg:#E1F2E5;--fun:#0B6E7F;--fun-bg:#DDF0F3;
+--font:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0D1A1E;--card:#15262B;--ink:#E6F0F2;--muted:#9DB3B9;--line:#264047;--sea:#4FC3D6;--sea-soft:#17353C;
+--move:#8DB4F0;--move-bg:#1C2D47;--eat:#F0C46B;--eat-bg:#3A2E12;--rest:#8FD3A3;--rest-bg:#173324;--fun:#4FC3D6;--fun-bg:#17353C;color-scheme:dark}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:var(--sea)}
+:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.top{padding:28px 0 16px}
+.top .eyebrow{font-size:13px;color:var(--muted);margin:0 0 6px}
+.top h1{font-size:26px;line-height:1.25;font-weight:700}
+.facts{display:flex;flex-direction:column;gap:2px;margin:14px 0 0;padding:0;list-style:none}
+.facts li{color:var(--muted);font-size:15px}
+.hotelbtn{display:inline-block;margin-top:14px;background:var(--sea);color:var(--bg);text-decoration:none;font-weight:700;border-radius:10px;padding:10px 14px;font-size:15px}
+.dnav{position:sticky;top:0;z-index:5;background:var(--bg)}
+.dnav .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px;overflow-x:auto}
+.dnav a{flex:1 0 auto;text-align:center;text-decoration:none;color:var(--ink);background:var(--card);border:0;border-radius:10px;padding:8px 12px;font-size:15px;font-weight:500;white-space:nowrap}
+.dnav a small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.day{padding:28px 0 8px;scroll-margin-top:64px}
+.day h2{font-size:22px;font-weight:700}
+.day .sum{color:var(--muted);margin:4px 0 12px;font-size:15px}
+.route{display:inline-block;margin-bottom:16px;border:1px solid var(--sea);color:var(--sea);text-decoration:none;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:700}
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.it{display:grid;grid-template-columns:60px 1fr;gap:12px;background:var(--card);border:0;border-radius:12px;padding:12px}
+.it time{min-width:0;font-variant-numeric:tabular-nums;font-weight:700;font-size:15px;padding-top:1px}
+.it time small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.it h3{font-size:16px;font-weight:700;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.it p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.tag{font-size:12px;font-weight:500;border-radius:6px;padding:1px 7px}
+.it[data-kind="move"] .tag{color:var(--move);background:var(--move-bg)}
+.it[data-kind="eat"] .tag{color:var(--eat);background:var(--eat-bg)}
+.it[data-kind="rest"] .tag{color:var(--rest);background:var(--rest-bg)}
+.it[data-kind="fun"] .tag{color:var(--fun);background:var(--fun-bg)}
+.map{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--sea)}
+.free{font-size:12px;color:var(--sea);background:var(--sea-soft);border-radius:6px;padding:1px 7px}
+.panel{margin:28px 0 0;background:var(--card);border:0;border-radius:12px;padding:16px}
+.panel h2{font-size:18px;font-weight:700;margin-bottom:10px}
+.panel ul{margin:0;padding-left:18px}
+.panel li{margin:6px 0;font-size:15px}
+.panel li span{color:var(--muted)}
+.panel .note{margin:10px 0 0;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <p class="eyebrow">2027년 3월 · 현지 시각 기준</p>
+  <h1>나트랑 가족여행 일정<br>3/19(금) ~ 3/22(월)</h1>
+  <ul class="facts">
+    <li>모벤픽 리조트 깜란 3박</li>
+    <li>성인 6 · 아이 3</li>
+    <li>3베드룸 풀빌라</li>
+  </ul>
+  <a class="hotelbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Movenpick+Resort+Cam+Ranh">모벤픽 리조트 지도로 열기</a>
+</header>
+
+<nav class="dnav" aria-label="날짜 바로가기">
+  <div class="wrap">
+    <a href="#mar19">3/19 금<small>도착</small></a>
+    <a href="#mar20">3/20 토<small>시내</small></a>
+    <a href="#mar21">3/21 일<small>호핑투어</small></a>
+    <a href="#mar22">3/22 월<small>귀국</small></a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section class="day" id="mar19">
+  <h2>3월 19일 금요일</h2>
+  <p class="sum">오전 도착, 점심 후 리조트 체크인</p>
+  <a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Cam+Ranh+International+Airport&amp;destination=Movenpick+Resort+Cam+Ranh&amp;waypoints=Lang+Chai+restaurant+K10+Cam+Hai+Dong+Cam+Lam+Khanh+Hoa&amp;travelmode=driving">하루 경로 구글지도로 보기</a>
+  <ol class="tl">
+    <li class="it" data-kind="move"><time>11:00</time><div><h3>나트랑 도착 <span class="tag">이동</span></h3><p>한국 시간 13:00 · 깜란 공항</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+International+Airport">지도</a></div></li>
+    <li class="it" data-kind="eat"><time>11:30</time><div><h3>랑짜이 해산물식당 <span class="tag">식사</span></h3><p>픽드랍 가능 · 입국 후 카톡으로 픽업 요청</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Lang+Chai+restaurant+K10+Cam+Hai+Dong+Cam+Lam+Khanh+Hoa">지도</a></div></li>
+    <li class="it" data-kind="move"><time>14:00</time><div><h3>호텔 도착 <span class="tag">이동</span></h3><p>셔틀 비용 지불</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Movenpick+Resort+Cam+Ranh">지도</a></div></li>
+    <li class="it" data-kind="fun"><time>15:00</time><div><h3>초콜릿 아워 <span class="free">무료</span></h3><p>취벨리 비어하우스 · 매일 15:00~16:00</p></div></li>
+    <li class="it" data-kind="fun"><time>15:00<small>대</small></time><div><h3>호텔 메인풀 버블파티 <span class="tag">체험</span></h3><p>메인풀 이벤트는 15:15~16:15 (아래 확인할 것 참고)</p></div></li>
+    <li class="it" data-kind="rest"><time>시간 선택</time><div><h3>호텔 사우나 <span class="free">무료</span></h3><p>예약 필수 · 스위스빌리지 사우나 09:00~18:00</p></div></li>
+    <li class="it" data-kind="fun"><time>17:00</time><div><h3>해피아워 <span class="free">무료</span></h3></div></li>
+    <li class="it" data-kind="eat"><time>19:00</time><div><h3>저녁식사 <span class="tag">배달</span></h3></div></li>
+  </ol>
+</section>
+
+<section class="day" id="mar20">
+  <h2>3월 20일 토요일</h2>
+  <p class="sum">셔틀로 시내 나들이, 오후에 리조트로 복귀</p>
+  <a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Movenpick+Resort+Cam+Ranh&amp;destination=Movenpick+Resort+Cam+Ranh&amp;waypoints=Po+Nagar+Cham+Towers+Nha+Trang%7CAn+Toi+Restaurant+Nha+Trang%7CDam+Market+Nha+Trang&amp;travelmode=driving">하루 경로 구글지도로 보기</a>
+  <ol class="tl">
+    <li class="it" data-kind="eat"><time>07:00</time><div><h3>조식 <span class="tag">식사</span></h3></div></li>
+    <li class="it" data-kind="move"><time>10:00</time><div><h3>시내행 셔틀 타기 <span class="tag">이동</span></h3><p>호텔↔시내 셔틀 · 약 40분 소요 · 인당 1,300원</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Movenpick+Resort+Cam+Ranh">출발지 지도</a></div></li>
+    <li class="it" data-kind="fun"><time>11:00</time><div><h3>뽀나가르탑 <span class="tag">체험</span></h3><p>그랩 이동 · 입장권 인당 3만 동</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Po+Nagar+Cham+Towers+Nha+Trang">지도</a></div></li>
+    <li class="it" data-kind="eat"><time>13:00</time><div><h3>안토이 점심식사 <span class="tag">식사</span></h3><p>식사 후 약국 쇼핑</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%82n+Th%C3%B4i+Restaurant+Nha+Trang">지도</a></div></li>
+    <li class="it" data-kind="fun"><time>14:30</time><div><h3>마사지 60분 또는 롯데마트 <span class="tag">체험</span></h3><p>둘 중 하나 선택</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=foot+massage+Nha+Trang">마사지 검색</a> &nbsp; <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Lotte+Mart+Nha+Trang">롯데마트</a></div></li>
+    <li class="it" data-kind="move"><time>16:00</time><div><h3>호텔행 셔틀 <span class="tag">이동</span></h3><p>탑승장소: McDonald's Gold Coast 앞 · 놓치면 그랩</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=McDonald%27s+Gold+Coast+Nha+Trang">지도</a></div></li>
+    <li class="it" data-kind="fun"><time>17:00</time><div><h3>해피아워 <span class="free">무료</span></h3></div></li>
+    <li class="it" data-kind="rest"><time>시간 선택</time><div><h3>호텔 사우나 <span class="free">무료</span></h3><p>예약 필수</p></div></li>
+    <li class="it" data-kind="eat"><time>19:00</time><div><h3>저녁식사 <span class="tag">배달</span></h3></div></li>
+  </ol>
+</section>
+
+<section class="day" id="mar21">
+  <h2>3월 21일 일요일</h2>
+  <p class="sum">호핑투어 하루</p>
+  <a class="route" target="_blank" rel="noopener" href="https://s.klook.com/c/E1xNVQdaX8">호핑투어 예약 페이지 열기 (Klook)</a>
+  <ol class="tl">
+    <li class="it" data-kind="eat"><time>06:30</time><div><h3>조식 <span class="tag">식사</span></h3></div></li>
+    <li class="it" data-kind="move"><time>07:30</time><div><h3>호핑투어 집결지로 출발 <span class="tag">이동</span></h3><p>셔틀 90만 동 · 집결지에서 베이커리 제공 · 집결지 위치는 예약 바우처 확인</p></div></li>
+    <li class="it" data-kind="fun"><time>08:30</time><div><h3>호핑투어 08:30~15:00 <span class="tag">체험</span></h3><p>나트랑 반일 스노클링 어드벤처(선내 바베큐 포함)</p></div></li>
+    <li class="it" data-kind="rest"><time>16:00</time><div><h3>호텔 사우나 <span class="free">무료</span></h3><p>예약 필수</p></div></li>
+    <li class="it" data-kind="fun"><time>17:00</time><div><h3>해피아워 <span class="free">무료</span></h3></div></li>
+    <li class="it" data-kind="eat"><time>19:00</time><div><h3>저녁식사 <span class="tag">배달</span></h3></div></li>
+  </ol>
+</section>
+
+<section class="day" id="mar22">
+  <h2>3월 22일 월요일</h2>
+  <p class="sum">리조트에서 쉬고 저녁에 공항으로</p>
+  <a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Movenpick+Resort+Cam+Ranh&amp;destination=Cam+Ranh+International+Airport&amp;waypoints=Ocean+Spa+Cam+Ranh%7CCam+Ranh+Spoon+Restaurant&amp;travelmode=driving">하루 경로 구글지도로 보기</a>
+  <ol class="tl">
+    <li class="it" data-kind="eat"><time>07:00</time><div><h3>조식 <span class="tag">식사</span></h3></div></li>
+    <li class="it" data-kind="rest"><time>09:00</time><div><h3>호텔 수영 <span class="tag">휴식</span></h3></div></li>
+    <li class="it" data-kind="rest"><time>09:00</time><div><h3>호텔 사우나 <span class="free">무료</span></h3><p>예약 필수</p></div></li>
+    <li class="it" data-kind="eat"><time>12:00</time><div><h3>점심 식사 <span class="tag">식사</span></h3></div></li>
+    <li class="it" data-kind="fun"><time>15:00</time><div><h3>초콜릿 아워 <span class="free">무료</span></h3><p>월요일은 메인풀 이벤트 없음</p></div></li>
+    <li class="it" data-kind="move"><time>16:00</time><div><h3>레이트 체크아웃 <span class="tag">가능 시</span></h3><p>호텔에 가능 여부 확인</p></div></li>
+    <li class="it" data-kind="fun"><time>16:00<small>~18:00</small></time><div><h3>마사지 <span class="tag">체험</span></h3><p>오션스파 · 픽드랍 제공</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ocean+Spa+Cam+Ranh">지도</a></div></li>
+    <li class="it" data-kind="eat"><time>18:00<small>~19:00</small></time><div><h3>저녁식사 <span class="tag">식사</span></h3><p>깜란스푼 · 픽드랍 제공</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+Spoon+Restaurant">지도</a></div></li>
+    <li class="it" data-kind="move"><time>20:00</time><div><h3>공항 출발 <span class="tag">이동</span></h3><p>깜란 국제공항</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+International+Airport">지도</a></div></li>
+    <li class="it" data-kind="move"><time>22:30</time><div><h3>인천행 이륙 <span class="tag">이동</span></h3></div></li>
+    <li class="it" data-kind="move"><time>24:00</time><div><h3>김해행 이륙 <span class="tag">이동</span></h3></div></li>
+  </ol>
+</section>
+
+<section class="panel" id="resort">
+  <h2>모벤픽 부대시설</h2>
+  <ul>
+    <li>스위스빌리지 사우나 <span>09:00~18:00 · 예약 필요</span></li>
+    <li>당구, 탁구 <span>09:00~22:00</span></li>
+    <li>헬스 <span>24시간</span></li>
+    <li>취벨리 비어하우스 <span>15:00 초콜릿 아워</span></li>
+    <li>타이푼 나이트클럽 <span>16:00~18:00 프리드너</span></li>
+    <li>스위스빌리지 로프파크 <span>유료 · 어린이 1.3만 원</span></li>
+    <li>메인수영장 이벤트 <span>15:15~16:15 · 금 풀게임, 토 아쿠아짐, 일 거품파티, 월 없음</span></li>
+    <li>셔틀버스 <span>호텔↔시내 · 인당 1,300원 · 40분 소요</span></li>
+  </ul>
+</section>
+
+<section class="panel" id="check">
+  <h2>확인할 것</h2>
+  <ul>
+    <li>3/19 버블파티: 부대시설 안내에는 금요일이 풀게임, 거품파티는 일요일입니다. 3/19가 금요일이라 이벤트 종류를 확인하세요.</li>
+    <li>3/21 일요일 거품파티(15:15~16:15)는 호핑투어 복귀 시간(15:00 종료)과 겹칠 수 있습니다.</li>
+    <li>사우나는 예약이 필수입니다. 3/19, 3/20, 3/21, 3/22 모두 시간을 정해 미리 예약하세요.</li>
+    <li>3/20 호텔행 셔틀 마지막 시간과 9명 좌석 여부를 확인하세요. 놓치면 그랩 2대가 필요합니다.</li>
+    <li>3/22 레이트 체크아웃(16:00)은 가능 여부에 따라 바뀝니다.</li>
+  </ul>
+  <p class="note">지도 링크는 상호 이름으로 검색한 결과를 엽니다. 랑짜이, 안토이, 오션스파, 깜란스푼은 이름이 같은 다른 가게가 나올 수 있으니 지도에서 한 번 확인하세요.</p>
+</section>
+
+<p class="wrap" style="padding:20px 16px 40px;font-size:13px;color:var(--muted);margin:0">일정은 한배가족클럽 게시글 내용을 기준으로 정리했습니다.</p>
+</main>
+
+</body>
+</html>
