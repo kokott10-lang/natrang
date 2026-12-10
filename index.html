@@ -47,6 +47,8 @@ a{color:var(--sea)}
 .it[data-kind="fun"] .tag{color:var(--fun);background:var(--fun-bg)}
 .map{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--sea)}
 .free{font-size:12px;color:var(--sea);background:var(--sea-soft);border-radius:6px;padding:1px 7px}
+.flight .panel{margin:0 0 8px}
+.flight li{margin:10px 0}
 .panel{margin:28px 0 0;background:var(--card);border:0;border-radius:12px;padding:16px}
 .panel h2{font-size:18px;font-weight:700;margin-bottom:10px}
 .panel ul{margin:0;padding-left:18px}
@@ -67,6 +69,17 @@ a{color:var(--sea)}
   </ul>
   <a class="hotelbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Movenpick+Resort+Cam+Ranh">모벤픽 리조트 지도로 열기</a>
 </header>
+
+<section class="wrap flight" aria-label="항공편">
+  <div class="panel">
+    <h2>비행기 (비엣젯)</h2>
+    <ul>
+      <li><b>인천 출발 (1명)</b> <span>3/19 금 07:00 인천 → 10:10 깜란 (VJ837)<br>3/22 월 22:30 깜란 → 3/23 화 05:25 인천</span></li>
+      <li><b>부산 출발 (2명)</b> <span>3/19 금 07:35 부산 → 10:35 깜란<br>3/22 월 → 3/23 화 00:05 깜란 → 06:30 부산</span></li>
+    </ul>
+    <p class="note">현지 시각 기준 · 직항</p>
+  </div>
+</section>
 
 <nav class="dnav" aria-label="날짜 바로가기">
   <div class="wrap">
@@ -141,7 +154,7 @@ a{color:var(--sea)}
     <li class="it" data-kind="eat"><time>18:00<small>~19:00</small></time><div><h3>저녁식사 <span class="tag">식사</span></h3><p>깜란스푼 · 픽드랍 제공</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+Spoon+Restaurant">지도</a></div></li>
     <li class="it" data-kind="move"><time>20:00</time><div><h3>공항 출발 <span class="tag">이동</span></h3><p>깜란 국제공항</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+International+Airport">지도</a></div></li>
     <li class="it" data-kind="move"><time>22:30</time><div><h3>인천행 이륙 <span class="tag">이동</span></h3></div></li>
-    <li class="it" data-kind="move"><time>24:00</time><div><h3>김해행 이륙 <span class="tag">이동</span></h3></div></li>
+    <li class="it" data-kind="move"><time>00:05<small>3/23</small></time><div><h3>김해행 이륙 <span class="tag">이동</span></h3></div></li>
   </ol>
 </section>
 
