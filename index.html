@@ -20,7 +20,7 @@ a{color:var(--sea)}
 :focus-visible{outline:2px solid var(--sea);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
-.top{padding:28px 0 16px}
+.top{padding:28px 16px 16px}
 .top .eyebrow{font-size:13px;color:var(--muted);margin:0 0 6px}
 .top h1{font-size:26px;line-height:1.25;font-weight:700}
 .facts{display:flex;flex-direction:column;gap:2px;margin:14px 0 0;padding:0;list-style:none}
@@ -48,7 +48,9 @@ a{color:var(--sea)}
 .map{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--sea)}
 .free{font-size:12px;color:var(--sea);background:var(--sea-soft);border-radius:6px;padding:1px 7px}
 .flight .panel{margin:0 0 8px}
+.flight ul{padding:0;list-style:none}
 .flight li{margin:8px 0;font-size:13px}
+.flight .l{display:block;white-space:nowrap}
 .flight h2{font-size:15px}
 .flight .note{font-size:12px}
 .panel{margin:28px 0 0;background:var(--card);border:0;border-radius:12px;padding:16px}
@@ -76,8 +78,8 @@ a{color:var(--sea)}
   <div class="panel">
     <h2>비행기 (비엣젯)</h2>
     <ul>
-      <li><b>인천 출발 (4명)</b> <span>3/19 금 07:00 인천 → 10:10 깜란 (VJ837)<br>3/22 월 22:30 깜란 → 3/23 화 05:25 인천</span></li>
-      <li><b>부산 출발 (5명)</b> <span>3/19 금 07:35 부산 → 10:35 깜란<br>3/22 월 → 3/23 화 00:05 깜란 → 06:30 부산</span></li>
+      <li><b>인천 출발 4명</b><span class="l">가는 편 3/19(금) 07:00 → 10:10</span><span class="l">오는 편 3/22(월) 22:30 → 3/23(화) 05:25</span></li>
+      <li><b>부산 출발 5명</b><span class="l">가는 편 3/19(금) 07:35 → 10:35</span><span class="l">오는 편 3/23(화) 00:05 → 06:30</span></li>
     </ul>
     <p class="note">현지 시각 기준 · 직항</p>
   </div>
