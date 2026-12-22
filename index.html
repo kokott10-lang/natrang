@@ -35,6 +35,7 @@ a{color:var(--sea)}
 .day h2{font-size:22px;font-weight:700}
 .day .sum{color:var(--muted);margin:4px 0 12px;font-size:15px}
 .route{display:inline-block;margin-bottom:16px;border:1px solid var(--sea);color:var(--sea);text-decoration:none;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:700}
+.tl .plan{font-size:13px;font-weight:700;color:var(--muted);margin:10px 0 -2px}
 .tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .it{display:grid;grid-template-columns:60px 1fr;gap:12px;background:var(--card);border:0;border-radius:12px;padding:12px}
 .it time{min-width:0;font-variant-numeric:tabular-nums;font-weight:700;font-size:15px;padding-top:1px}
@@ -148,17 +149,23 @@ a{color:var(--sea)}
 
 <section class="day" id="mar22">
   <h2>3월 22일 월요일</h2>
-  <p class="sum">오전 시내 구경, 오후 마사지 후 저녁에 공항으로</p>
-  <a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Movenpick+Resort+Cam+Ranh&amp;destination=Cam+Ranh+International+Airport&amp;waypoints=Po+Nagar+Cham+Towers+Nha+Trang%7CPizza+4P%27s+Sheraton+28+Tran+Phu+Nha+Trang%7CCoconut+Massage+20+Tran+Phu+Nha+Trang%7CCam+Ranh+Spoon+Restaurant&amp;travelmode=driving">하루 경로 구글지도로 보기</a>
+  <p class="sum">레이트체크아웃 여부에 따라 1안·2안, 저녁 이후는 공통</p>
+  <a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Movenpick+Resort+Cam+Ranh&amp;destination=Cam+Ranh+International+Airport&amp;waypoints=Pizza+4P%27s+Sheraton+28+Tran+Phu+Nha+Trang%7CCoconut+Massage+20+Tran+Phu+Nha+Trang%7CCam+Ranh+Spoon+Restaurant&amp;travelmode=driving">1안 경로 구글지도로 보기</a>
   <ol class="tl">
     <li class="it" data-kind="eat"><time>07:00</time><div><h3>조식 <span class="tag">식사</span></h3></div></li>
-    <li class="it" data-kind="move"><time>10:00</time><div><h3>시내행 셔틀 타기 <span class="tag">이동</span></h3><p>호텔↔시내 셔틀 · 약 40분 소요 · 3/22 운행 시간은 호텔에 확인 (안 되면 그랩)</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Movenpick+Resort+Cam+Ranh">출발지 지도</a></div></li>
-    <li class="it" data-kind="fun"><time>11:00</time><div><h3>뽀나가르탑 <span class="tag">체험</span></h3><p>그랩 이동 · 입장권 인당 3만 동</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Po+Nagar+Cham+Towers+Nha+Trang">지도</a></div></li>
-    <li class="it" data-kind="eat"><time>12:30</time><div><h3>피자포피스 점심식사 <span class="tag">식사</span></h3><p>Pizza 4P's 쉐라톤 지점(28 Trần Phú) · 12:30 예약 · 식사 후 약국 쇼핑</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+4P%27s+Sheraton+28+Tran+Phu+Nha+Trang">지도</a></div></li>
-    <li class="it" data-kind="fun"><time>14:00</time><div><h3>코코넛 마사지 60분 <span class="tag">체험</span></h3><p>Nha Trang Center 2층(20 Trần Phú) · 식사 후 도보 이동 · 14:00 마사지 60분</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Coconut+Massage+20+Tran+Phu+Nha+Trang">지도</a></div></li>
+    <li class="plan">1안 · 레이트체크아웃이 안 될 때</li>
+    <li class="it" data-kind="move"><time>10:00</time><div><h3>체크아웃 &amp; 시내행 셔틀 타기 <span class="tag">이동</span></h3><p>호텔↔시내 셔틀 · 약 40분 소요 · 3/22 운행 시간은 호텔에 확인 (안 되면 그랩)</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Movenpick+Resort+Cam+Ranh">지도</a></div></li>
+    <li class="it" data-kind="fun"><time>11:00</time><div><h3>약국 쇼핑 등 <span class="tag">체험</span></h3></div></li>
+    <li class="it" data-kind="eat"><time>12:30</time><div><h3>피자포피스 점심식사 <span class="tag">식사</span></h3><p>Pizza 4P's 쉐라톤 지점(28 Trần Phú) · 12:30 예약</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+4P%27s+Sheraton+28+Tran+Phu+Nha+Trang">지도</a></div></li>
+    <li class="it" data-kind="fun"><time>14:00</time><div><h3>마사지 60분 <span class="tag">체험</span></h3><p>코코넛 마사지 · Nha Trang Center 2층(20 Trần Phú) · 도보 이동</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Coconut+Massage+20+Tran+Phu+Nha+Trang">지도</a></div></li>
     <li class="it" data-kind="move"><time>16:00</time><div><h3>호텔행 셔틀 탑승 <span class="tag">이동</span></h3><p>탑승장소: McDonald's Gold Coast 앞 · 3/22 시간은 호텔에 확인</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=McDonald%27s+Gold+Coast+Nha+Trang">지도</a></div></li>
-    <li class="it" data-kind="fun"><time>17:00</time><div><h3>해피아워 <span class="free">무료</span></h3><p>간단한 안주와 맥주 제공</p></div></li>
-    <li class="it" data-kind="rest"><time>시간 선택</time><div><h3>호텔 사우나 <span class="tag">선택</span> <span class="free">무료</span></h3><p>예약 필수</p></div></li>
+    <li class="plan">2안 · 레이트체크아웃이 될 때</li>
+    <li class="it" data-kind="rest"><time>오전</time><div><h3>호텔 수영 및 휴식 <span class="tag">휴식</span></h3></div></li>
+    <li class="it" data-kind="eat"><time>12:00</time><div><h3>점심식사 <span class="tag">식사</span></h3></div></li>
+    <li class="it" data-kind="fun"><time>14:00</time><div><h3>마사지 60분 <span class="tag">체험</span></h3></div></li>
+    <li class="it" data-kind="move"><time>16:00</time><div><h3>체크아웃 <span class="tag">이동</span></h3></div></li>
+    <li class="it" data-kind="fun"><time>16:00</time><div><h3>마사지 <span class="tag">체험</span></h3><p>픽드랍 제공</p></div></li>
+    <li class="plan">공통 일정</li>
     <li class="it" data-kind="eat"><time>18:30</time><div><h3>저녁식사 <span class="tag">식사</span></h3><p>깜란스푼 · 픽드랍 제공</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+Spoon+Restaurant">지도</a></div></li>
     <li class="it" data-kind="move"><time>20:00</time><div><h3>공항 출발 <span class="tag">이동</span></h3><p>깜란 국제공항</p><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cam+Ranh+International+Airport">지도</a></div></li>
     <li class="it" data-kind="move"><time>22:30</time><div><h3>인천행 이륙 <span class="tag">이동</span></h3></div></li>
